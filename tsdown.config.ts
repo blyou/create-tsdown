@@ -1,10 +1,7 @@
 import { defineConfig } from 'tsdown'
 
 export default defineConfig({
-  dts: {
-    generator: 'oxc',
-  },
-  exports: true,
-  // ...config options
-  format: ['esm', 'cjs'],
+  entry: ['src/index.ts', 'src/run.ts'],
+  format: ['esm'],
+  clean: true,
 })
