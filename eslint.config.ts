@@ -15,13 +15,7 @@ export default defineConfigWithVueTs(
     files: ['**/*.{vue,ts,mts,tsx}'],
   },
 
-  globalIgnores([
-    '**/dist/**',
-    '**/dist-ssr/**',
-    '**/coverage/**',
-    'templates/**',
-    'my-tsdown-package/**',
-  ]),
+  globalIgnores(['**/dist/**', '**/dist-ssr/**', '**/coverage/**', 'templates/**']),
 
   ...pluginVue.configs['flat/recommended'],
   vueTsConfigs.recommended,
