@@ -1,6 +1,6 @@
 {
-  "name": "create-tsdown",
-  "version": "0.1.1",
+  "name": "@blyou/create-tsdown",
+  "version": "0.1.2",
   "description": "Create a new tsdown project from the built-in template",
   "license": "MIT",
   "bin": {
